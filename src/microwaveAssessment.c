@@ -1,6 +1,6 @@
 /*
  * microwaveAssessment.c
- * Author : Khalid Ali Abdela s4801947
+ * Author : Khalid Ali Abdela
  */
 #define F_CPU 8000000UL
 
@@ -758,3 +758,4 @@ int main(void)
 		run_microwave();
 	}
 }
+
